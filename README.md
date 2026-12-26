@@ -64,9 +64,9 @@ I'm a Senior SDET and QA lead in Hyderabad, India. I've spent 7+ years building 
 
 Bad data does as much damage as a bad build. This project loads a shop's daily files and publishes new data only when every important check passes. To prove the checks work, its tests plant eight bugs in the pipeline, and all eight get blocked. Palantir Foundry's data checks can stop a build in the same way.
 
-<a href="https://github.com/Iamshaibaz/iamshaibaz.github.io/tree/main/etl-testing-framework"><img src="./assets/etl-report.webp" width="100%" alt="Pipeline report: 312 source orders, of which 288 were loaded, 11 replaced and 13 rejected, with all 11 checks passed"></a>
+<a href="https://github.com/Iamshaibaz/etl-testing-framework"><img src="./assets/etl-report.webp" width="100%" alt="Pipeline report: 312 source orders, of which 288 were loaded, 11 replaced and 13 rejected, with all 11 checks passed"></a>
 
-Built with Python, SQL, DuckDB and pytest, on made-up sample data. **[Plant a bug yourself](https://iamshaibaz.github.io/#data)** or **[see the code](https://github.com/Iamshaibaz/iamshaibaz.github.io/tree/main/etl-testing-framework)**
+Built with Python, SQL, DuckDB and pytest, on made-up sample data. **[Plant a bug yourself](https://iamshaibaz.github.io/#data)** or **[see the code](https://github.com/Iamshaibaz/etl-testing-framework)**
 
 ## QA Hub, a test platform
 
