@@ -1,4 +1,4 @@
-<a href="https://iamshaibaz.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.webp"><img src="./assets/banner.webp" width="100%" alt="Quality engineering for software and data. Shaibaz Mohammed, Senior SDET and QA lead, Hyderabad. Animation: boxes of code and data travel along two belts to a quality gate. Good ones pass, and bad ones turn red and break apart."></picture></a>
+<a href="https://iamshaibaz.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.webp"><source type="image/avif" srcset="./assets/banner.avif"><img src="./assets/banner.webp" width="100%" alt="Quality engineering for software and data. Shaibaz Mohammed, Senior SDET and QA lead, Hyderabad. Animation: boxes of code and data travel along two belts to a quality gate. Good ones pass, and bad ones turn red and break apart."></picture></a>
 
 I'm a Senior SDET and QA lead in Hyderabad, India. I've spent 7+ years building test automation and CI gates, and I now bring the same checks to data pipelines.
 
