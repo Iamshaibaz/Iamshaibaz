@@ -5,7 +5,7 @@ I'm a Senior SDET and QA lead in Hyderabad, India. I've spent 7+ years building 
 - **Quality engineering:** test frameworks for web, API, mobile and load testing, and CI gates that stop a build when a test fails
 - **Data engineering:** pipelines in Python and SQL, ETL testing, checks that stop bad data from being published, and Palantir Foundry
 
-**Open to QA automation and data engineering roles**, in Hyderabad or remote.
+**Open to QA automation and data engineering**, in Hyderabad or remote.
 
 <a href="https://iamshaibaz.github.io/"><img src="https://img.shields.io/badge/See_my_portfolio-0b5d63?style=flat-square" alt="See my portfolio"></a> <a href="https://www.linkedin.com/in/iamshaibaz/"><img src="https://img.shields.io/badge/LinkedIn-3a474a?style=flat-square" alt="LinkedIn"></a> <a href="https://twitter.com/ShaibazIam"><img src="https://img.shields.io/badge/X-3a474a?style=flat-square" alt="X"></a>
 
