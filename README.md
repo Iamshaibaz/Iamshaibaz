@@ -1,4 +1,4 @@
-<a href="https://iamshaibaz.github.io/"><img src="./assets/header.svg?v=7" width="100%" alt="Quality engineering for software and data. Shaibaz Mohammed, Senior SDET and QA lead, Hyderabad. Animation: scattered points pass a checkpoint and leave in even rows, while the bad ones turn red and drop."></a>
+<a href="https://iamshaibaz.github.io/"><img src="./assets/banner.svg" width="100%" alt="Quality engineering for software and data. Shaibaz Mohammed, Senior SDET and QA lead, Hyderabad. Animation: scattered points pass a checkpoint and leave in even rows, while the bad ones turn red and drop."></a>
 
 I'm a Senior SDET and QA lead in Hyderabad, India. I've spent 7+ years building test automation and CI gates, and I now bring the same checks to data pipelines.
 
