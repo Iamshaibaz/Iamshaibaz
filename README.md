@@ -1,21 +1,74 @@
-<a href="https://iamshaibaz.github.io/"><img src="./assets/header.svg?v=4" width="100%" alt="I stop broken builds from shipping. Shaibaz Mohammed, Senior SDET and QA lead. Animation: a quality gate lets good builds through to a truck and drops the ones with bugs into a bin."></a>
+<a href="https://iamshaibaz.github.io/"><img src="./assets/header.svg?v=6" width="100%" alt="Quality engineering for software and data. Shaibaz Mohammed, Senior SDET and QA lead, Hyderabad. Diagram: a software release passes every test, and a data release is stopped when a check on amounts fails."></a>
 
-I'm a Senior SDET and QA lead in Hyderabad, India. For 7+ years I've built test automation for web, API and mobile, and the CI gates that act on it.
+I'm a Senior SDET and QA lead in Hyderabad, India. I've spent 7+ years building test automation and CI gates, and I now bring the same checks to data pipelines.
 
-**Open to Senior SDET and QA Automation Lead roles**, in Hyderabad or remote.
+- **Quality engineering:** test frameworks for web, API, mobile and load testing, and CI gates that stop a build when a test fails
+- **Data engineering:** pipelines in Python and SQL, ETL testing, checks that stop bad data from being published, and Palantir Foundry
 
-<a href="https://iamshaibaz.github.io/"><img src="https://img.shields.io/badge/See_my_portfolio-ffce2b?style=for-the-badge" alt="See my portfolio"></a> <a href="https://www.linkedin.com/in/iamshaibaz/"><img src="https://img.shields.io/badge/LinkedIn-2438e8?style=for-the-badge" alt="LinkedIn"></a> <a href="https://twitter.com/ShaibazIam"><img src="https://img.shields.io/badge/X-10123a?style=for-the-badge" alt="X"></a>
+**Open to QA automation and data engineering roles**, in Hyderabad or remote.
 
-<img src="./assets/tools/java.svg" width="72" height="72" alt="Java"> <img src="./assets/tools/typescript.svg" width="72" height="72" alt="TypeScript"> <img src="./assets/tools/selenium.svg" width="72" height="72" alt="Selenium"> <img src="./assets/tools/playwright.svg" width="72" height="72" alt="Playwright"> <img src="./assets/tools/appium.svg" width="72" height="72" alt="Appium"> <img src="./assets/tools/cucumber.svg" width="72" height="72" alt="Cucumber"> <img src="./assets/tools/jmeter.svg" width="72" height="72" alt="JMeter"> <img src="./assets/tools/jenkins.svg" width="72" height="72" alt="Jenkins"> <img src="./assets/tools/docker.svg" width="72" height="72" alt="Docker"> <img src="./assets/tools/aws.svg" width="72" height="72" alt="AWS">
+<a href="https://iamshaibaz.github.io/"><img src="https://img.shields.io/badge/See_my_portfolio-0b5d63?style=flat-square" alt="See my portfolio"></a> <a href="https://www.linkedin.com/in/iamshaibaz/"><img src="https://img.shields.io/badge/LinkedIn-3a474a?style=flat-square" alt="LinkedIn"></a> <a href="https://twitter.com/ShaibazIam"><img src="https://img.shields.io/badge/X-3a474a?style=flat-square" alt="X"></a>
 
-## Results so far
+## Tools
+
+**Test automation**<br>
+<img src="./assets/tools/selenium.svg" height="28" alt="Selenium"> <img src="./assets/tools/playwright.svg" height="28" alt="Playwright"> <img src="./assets/tools/cypress.svg" height="28" alt="Cypress"> <img src="./assets/tools/appium.svg" height="28" alt="Appium"> <img src="./assets/tools/robot-framework.svg" height="28" alt="Robot Framework"> <img src="./assets/tools/selenium-grid.svg" height="28" alt="Selenium Grid"> <img src="./assets/tools/browserstack.svg" height="28" alt="BrowserStack"> <img src="./assets/tools/testng.svg" height="28" alt="TestNG"> <img src="./assets/tools/junit-5.svg" height="28" alt="JUnit 5"> <img src="./assets/tools/cucumber.svg" height="28" alt="Cucumber"> <img src="./assets/tools/mocha.svg" height="28" alt="Mocha"> <img src="./assets/tools/jest.svg" height="28" alt="Jest"> <img src="./assets/tools/vitest.svg" height="28" alt="Vitest"> <img src="./assets/tools/autoit.svg" height="28" alt="AutoIt">
+
+**Data**<br>
+<img src="./assets/tools/palantir-foundry.svg" height="28" alt="Palantir Foundry"> <img src="./assets/tools/sql.svg" height="28" alt="SQL"> <img src="./assets/tools/postgresql.svg" height="28" alt="PostgreSQL"> <img src="./assets/tools/mysql.svg" height="28" alt="MySQL"> <img src="./assets/tools/mongodb.svg" height="28" alt="MongoDB"> <img src="./assets/tools/redis.svg" height="28" alt="Redis"> <img src="./assets/tools/cassandra.svg" height="28" alt="Cassandra"> <img src="./assets/tools/neo4j.svg" height="28" alt="Neo4j"> <img src="./assets/tools/kafka.svg" height="28" alt="Kafka"> <img src="./assets/tools/dbeaver.svg" height="28" alt="DBeaver"> <img src="./assets/tools/qr-migrator.svg" height="28" alt="QR Migrator">
+
+**Languages and frameworks**<br>
+<img src="./assets/tools/java.svg" height="28" alt="Java"> <img src="./assets/tools/python.svg" height="28" alt="Python"> <img src="./assets/tools/typescript.svg" height="28" alt="TypeScript"> <img src="./assets/tools/javascript.svg" height="28" alt="JavaScript"> <img src="./assets/tools/node-js.svg" height="28" alt="Node.js"> <img src="./assets/tools/spring-boot.svg" height="28" alt="Spring Boot">
+
+**API testing**<br>
+<img src="./assets/tools/rest-assured.svg" height="28" alt="REST Assured"> <img src="./assets/tools/karate.svg" height="28" alt="Karate"> <img src="./assets/tools/postman.svg" height="28" alt="Postman"> <img src="./assets/tools/newman.svg" height="28" alt="Newman"> <img src="./assets/tools/soapui.svg" height="28" alt="SoapUI"> <img src="./assets/tools/wiremock.svg" height="28" alt="WireMock"> <img src="./assets/tools/swagger.svg" height="28" alt="Swagger">
+
+**Performance and security**<br>
+<img src="./assets/tools/jmeter.svg" height="28" alt="JMeter"> <img src="./assets/tools/burp-suite.svg" height="28" alt="Burp Suite"> <img src="./assets/tools/charles-proxy.svg" height="28" alt="Charles Proxy"> <img src="./assets/tools/fiddler.svg" height="28" alt="Fiddler">
+
+**CI/CD**<br>
+<img src="./assets/tools/jenkins.svg" height="28" alt="Jenkins"> <img src="./assets/tools/github-actions.svg" height="28" alt="GitHub Actions"> <img src="./assets/tools/gitlab-ci-cd.svg" height="28" alt="GitLab CI/CD"> <img src="./assets/tools/aws-codepipeline.svg" height="28" alt="AWS CodePipeline"> <img src="./assets/tools/azure-devops.svg" height="28" alt="Azure DevOps"> <img src="./assets/tools/harness.svg" height="28" alt="Harness"> <img src="./assets/tools/sonarqube.svg" height="28" alt="SonarQube">
+
+**Cloud and platforms**<br>
+<img src="./assets/tools/aws.svg" height="28" alt="AWS"> <img src="./assets/tools/azure.svg" height="28" alt="Azure"> <img src="./assets/tools/azure-functions.svg" height="28" alt="Azure Functions"> <img src="./assets/tools/docker.svg" height="28" alt="Docker"> <img src="./assets/tools/kubernetes.svg" height="28" alt="Kubernetes"> <img src="./assets/tools/rancher.svg" height="28" alt="Rancher"> <img src="./assets/tools/nginx.svg" height="28" alt="Nginx"> <img src="./assets/tools/linux.svg" height="28" alt="Linux"> <img src="./assets/tools/servicenow.svg" height="28" alt="ServiceNow">
+
+**Reporting and monitoring**<br>
+<img src="./assets/tools/allure.svg" height="28" alt="Allure"> <img src="./assets/tools/extent-reports.svg" height="28" alt="Extent Reports"> <img src="./assets/tools/testrail.svg" height="28" alt="TestRail"> <img src="./assets/tools/zephyr.svg" height="28" alt="Zephyr"> <img src="./assets/tools/dynatrace.svg" height="28" alt="Dynatrace"> <img src="./assets/tools/splunk.svg" height="28" alt="Splunk"> <img src="./assets/tools/kibana.svg" height="28" alt="Kibana"> <img src="./assets/tools/log4j.svg" height="28" alt="Log4j">
+
+**AI-assisted development**<br>
+<img src="./assets/tools/claude.svg" height="28" alt="Claude"> <img src="./assets/tools/claude-code.svg" height="28" alt="Claude Code"> <img src="./assets/tools/github-copilot.svg" height="28" alt="GitHub Copilot"> <img src="./assets/tools/chatgpt.svg" height="28" alt="ChatGPT"> <img src="./assets/tools/atlassian-rovo.svg" height="28" alt="Atlassian Rovo">
+
+<details>
+<summary><b>Build tools, editors and team tools</b></summary>
+<br>
+
+**Build and version control**<br>
+<img src="./assets/tools/maven.svg" height="28" alt="Maven"> <img src="./assets/tools/gradle.svg" height="28" alt="Gradle"> <img src="./assets/tools/npm.svg" height="28" alt="npm"> <img src="./assets/tools/yarn.svg" height="28" alt="Yarn"> <img src="./assets/tools/git.svg" height="28" alt="Git"> <img src="./assets/tools/github.svg" height="28" alt="GitHub"> <img src="./assets/tools/gitlab.svg" height="28" alt="GitLab"> <img src="./assets/tools/bitbucket.svg" height="28" alt="Bitbucket">
+
+**Editors**<br>
+<img src="./assets/tools/intellij-idea.svg" height="28" alt="IntelliJ IDEA"> <img src="./assets/tools/vs-code.svg" height="28" alt="VS Code"> <img src="./assets/tools/eclipse.svg" height="28" alt="Eclipse"> <img src="./assets/tools/pycharm.svg" height="28" alt="PyCharm"> <img src="./assets/tools/android-studio.svg" height="28" alt="Android Studio"> <img src="./assets/tools/notepadpp.svg" height="28" alt="Notepad++">
+
+**Team tools**<br>
+<img src="./assets/tools/jira.svg" height="28" alt="Jira"> <img src="./assets/tools/confluence.svg" height="28" alt="Confluence"> <img src="./assets/tools/notion.svg" height="28" alt="Notion"> <img src="./assets/tools/slack.svg" height="28" alt="Slack"> <img src="./assets/tools/microsoft-teams.svg" height="28" alt="Microsoft Teams"> <img src="./assets/tools/google-chat.svg" height="28" alt="Google Chat"> <img src="./assets/tools/discord.svg" height="28" alt="Discord"> <img src="./assets/tools/amazon-chime.svg" height="28" alt="Amazon Chime">
+
+</details>
+
+## Results
 
 - **3 days to 1:** regression testing time at Zopsmart
 - **1,600+** automated UI, API and backend tests built at Zopsmart and Amazon
 - **2,000** concurrent users simulated in load tests
 - **6** people in the QA team I lead
 
-## QA Hub, the test platform I'm building
+## ETL testing framework
+
+Bad data does as much damage as a bad build. This project loads a shop's daily files and publishes new data only when every important check passes. To prove the checks work, its tests plant eight bugs in the pipeline, and all eight get blocked. Palantir Foundry's data checks can stop a build in the same way.
+
+<a href="https://github.com/Iamshaibaz/iamshaibaz.github.io/tree/main/etl-testing-framework"><img src="./assets/etl-report.webp" width="100%" alt="Pipeline report: 312 source orders, of which 288 were loaded, 11 replaced and 13 rejected, with all 11 checks passed"></a>
+
+Built with Python, SQL, DuckDB and pytest, on made-up sample data. **[Plant a bug yourself](https://iamshaibaz.github.io/#data)** or **[see the code](https://github.com/Iamshaibaz/iamshaibaz.github.io/tree/main/etl-testing-framework)**
+
+## QA Hub, a test platform
 
 Test cases, API checks, load tests, coverage and Jira usually live in separate tools. QA Hub puts them in one place that a team can host itself. It's written in TypeScript with Next.js, NestJS and PostgreSQL.
 
@@ -23,44 +76,29 @@ Test cases, API checks, load tests, coverage and Jira usually live in separate t
 
 The code is private and the screen shows demo data. **[See more screens](https://iamshaibaz.github.io/#qahub)**
 
-## Test code you can read
+## Public code
 
 - **[Playwright, web and API](https://github.com/Iamshaibaz/saucedemo-e2e-tests):** shop login, inventory and cart flows, plus a booking API from create to delete. TypeScript, Playwright, GitHub Actions.
 - **[API automation framework](https://github.com/Iamshaibaz/api-automation-framework):** full booking lifecycle, malformed requests, bad logins and JSON schemas. Java, REST Assured, JUnit 5, Docker.
 - **[Mobile automation framework](https://github.com/Iamshaibaz/mobile-automation-framework):** login, cart and checkout on a demo Android app. Java, Appium, TestNG, Docker.
 - **[Selenium BDD framework](https://github.com/Iamshaibaz/Java_Selenium_BDD_Framework):** browser tests written as plain-English scenarios. Java, Selenium, Cucumber, Maven.
 
-## Desktop apps I build for myself
+## Desktop apps
 
 <table>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/Iamshaibaz/pulse"><img src="./assets/pulse.webp" alt="Pulse showing live processor and memory graphs"></a><br><b><a href="https://github.com/Iamshaibaz/pulse">Pulse</a></b><br>Live system monitor for Linux and macOS</td>
     <td width="33%" valign="top"><a href="https://github.com/Iamshaibaz/findall"><img src="./assets/findall.webp" alt="FindAll listing files that contain a word"></a><br><b><a href="https://github.com/Iamshaibaz/findall">FindAll</a></b><br>Search by file name or inside files</td>
-    <td width="33%" valign="top"><a href="https://github.com/Iamshaibaz/freespace"><img src="./assets/freespace.webp" alt="FreeSpace listing the biggest files on a disk"></a><br><b><a href="https://github.com/Iamshaibaz/freespace">FreeSpace</a></b><br>Shows what's eating your disk, biggest first</td>
+    <td width="33%" valign="top"><a href="https://github.com/Iamshaibaz/freespace"><img src="./assets/freespace.webp" alt="FreeSpace listing the biggest files on a disk"></a><br><b><a href="https://github.com/Iamshaibaz/freespace">FreeSpace</a></b><br>Shows what is using your disk, biggest first</td>
   </tr>
 </table>
 
 Also: [CamView](https://github.com/Iamshaibaz/camview) for your camera, [Edit-PDF](https://github.com/Iamshaibaz/edit-pdf), [QuickNote](https://github.com/Iamshaibaz/quicknote) for the system tray, and [Glimpse](https://github.com/Iamshaibaz/glimpse), an image viewer.
 
-## What I work with
-
-| Area | Tools |
-|:--|:--|
-| **Languages** | Java, JavaScript, TypeScript, Python, SQL, Node.js, Spring Boot |
-| **Web and mobile testing** | Selenium, Playwright, Cypress, Appium, Robot Framework, BrowserStack, Selenium Grid |
-| **API testing** | REST Assured, Karate, Postman, Newman, SoapUI, WireMock, Swagger |
-| **Runners and BDD** | TestNG, JUnit 5, Cucumber, Mocha, Jest, Vitest |
-| **Performance and security** | JMeter, Burp Suite, Charles Proxy, Fiddler |
-| **CI/CD** | Jenkins, GitHub Actions, GitLab CI/CD, AWS CodePipeline, Azure DevOps, Harness, SonarQube |
-| **Cloud and containers** | AWS, Azure, Docker, Kubernetes, Rancher, Nginx, Linux |
-| **Data and messaging** | PostgreSQL, MySQL, MongoDB, Redis, Cassandra, Neo4j, Kafka |
-| **Reporting and monitoring** | Allure, Extent Reports, TestRail, Zephyr, Dynatrace, Splunk, Kibana |
-| **AI-assisted development** | Claude, Claude Code, GitHub Copilot, ChatGPT, Atlassian Rovo |
-
 ## On GitHub
 
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Iamshaibaz&show_icons=true&disable_animations=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2438e8&title_color=ffce2b&icon_color=ffce2b&text_color=ffffff&ring_color=ffce2b" alt="GitHub stats"> <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Iamshaibaz&layout=compact&langs_count=8&hide_border=true&bg_color=2438e8&title_color=ffce2b&text_color=ffffff" alt="Top languages">
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Iamshaibaz&show_icons=true&disable_animations=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b4a50&title_color=ffffff&icon_color=a9d6d9&text_color=ffffff&ring_color=a9d6d9" alt="GitHub stats"> <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Iamshaibaz&layout=compact&langs_count=8&hide_border=true&bg_color=0b4a50&title_color=ffffff&text_color=ffffff" alt="Top languages">
 
-<img src="https://streak-stats.demolab.com?user=Iamshaibaz&disable_animations=true&hide_border=true&background=2438e8&ring=ffce2b&fire=ffce2b&currStreakLabel=ffce2b&sideNums=ffffff&currStreakNum=ffffff&sideLabels=ffffff&dates=e2e6ff&stroke=6f86ff" alt="GitHub streak">
+<img src="https://streak-stats.demolab.com?user=Iamshaibaz&disable_animations=true&hide_border=true&background=0b4a50&ring=a9d6d9&fire=a9d6d9&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&sideLabels=ffffff&dates=d5e6e7&stroke=3f777c" alt="GitHub streak">
 
-<img src="https://komarev.com/ghpvc/?username=Iamshaibaz&label=Profile%20views&color=2438e8&style=flat-square" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=Iamshaibaz&label=Profile%20views&color=0b5d63&style=flat-square" alt="Profile views">
