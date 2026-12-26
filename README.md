@@ -1,4 +1,4 @@
-<a href="https://iamshaibaz.github.io/"><img src="./assets/header.svg?v=6" width="100%" alt="Quality engineering for software and data. Shaibaz Mohammed, Senior SDET and QA lead, Hyderabad. Diagram: a software release passes every test, and a data release is stopped when a check on amounts fails."></a>
+<a href="https://iamshaibaz.github.io/"><img src="./assets/header.svg?v=7" width="100%" alt="Quality engineering for software and data. Shaibaz Mohammed, Senior SDET and QA lead, Hyderabad. Animation: scattered points pass a checkpoint and leave in even rows, while the bad ones turn red and drop."></a>
 
 I'm a Senior SDET and QA lead in Hyderabad, India. I've spent 7+ years building test automation and CI gates, and I now bring the same checks to data pipelines.
 
@@ -7,7 +7,7 @@ I'm a Senior SDET and QA lead in Hyderabad, India. I've spent 7+ years building 
 
 **Open to QA automation and data engineering**, in Hyderabad or remote.
 
-<a href="https://iamshaibaz.github.io/"><img src="https://img.shields.io/badge/See_my_portfolio-0b5d63?style=flat-square" alt="See my portfolio"></a> <a href="https://www.linkedin.com/in/iamshaibaz/"><img src="https://img.shields.io/badge/LinkedIn-3a474a?style=flat-square" alt="LinkedIn"></a> <a href="https://twitter.com/ShaibazIam"><img src="https://img.shields.io/badge/X-3a474a?style=flat-square" alt="X"></a>
+<a href="https://iamshaibaz.github.io/"><img src="https://img.shields.io/badge/See_my_portfolio-1f6feb?style=flat-square" alt="See my portfolio"></a> <a href="https://www.linkedin.com/in/iamshaibaz/"><img src="https://img.shields.io/badge/LinkedIn-263347?style=flat-square" alt="LinkedIn"></a> <a href="https://twitter.com/ShaibazIam"><img src="https://img.shields.io/badge/X-263347?style=flat-square" alt="X"></a>
 
 ## Tools
 
@@ -97,8 +97,8 @@ Also: [CamView](https://github.com/Iamshaibaz/camview) for your camera, [Edit-PD
 
 ## On GitHub
 
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Iamshaibaz&show_icons=true&disable_animations=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b4a50&title_color=ffffff&icon_color=a9d6d9&text_color=ffffff&ring_color=a9d6d9" alt="GitHub stats"> <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Iamshaibaz&layout=compact&langs_count=8&hide_border=true&bg_color=0b4a50&title_color=ffffff&text_color=ffffff" alt="Top languages">
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Iamshaibaz&show_icons=true&disable_animations=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b1220&title_color=ffffff&icon_color=74b3ff&text_color=ffffff&ring_color=74b3ff" alt="GitHub stats"> <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Iamshaibaz&layout=compact&langs_count=8&hide_border=true&bg_color=0b1220&title_color=ffffff&text_color=ffffff" alt="Top languages">
 
-<img src="https://streak-stats.demolab.com?user=Iamshaibaz&disable_animations=true&hide_border=true&background=0b4a50&ring=a9d6d9&fire=a9d6d9&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&sideLabels=ffffff&dates=d5e6e7&stroke=3f777c" alt="GitHub streak">
+<img src="https://streak-stats.demolab.com?user=Iamshaibaz&disable_animations=true&hide_border=true&background=0b1220&ring=74b3ff&fire=74b3ff&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&sideLabels=ffffff&dates=b9c6d8&stroke=263347" alt="GitHub streak">
 
-<img src="https://komarev.com/ghpvc/?username=Iamshaibaz&label=Profile%20views&color=0b5d63&style=flat-square" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=Iamshaibaz&label=Profile%20views&color=1f6feb&style=flat-square" alt="Profile views">
