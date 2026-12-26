@@ -6,6 +6,8 @@ I'm a Senior SDET and QA lead in Hyderabad, India. For 7+ years I've built test 
 
 <a href="https://iamshaibaz.github.io/"><img src="https://img.shields.io/badge/See_my_portfolio-ffce2b?style=for-the-badge" alt="See my portfolio"></a> <a href="https://www.linkedin.com/in/iamshaibaz/"><img src="https://img.shields.io/badge/LinkedIn-2438e8?style=for-the-badge" alt="LinkedIn"></a> <a href="https://twitter.com/ShaibazIam"><img src="https://img.shields.io/badge/X-10123a?style=for-the-badge" alt="X"></a>
 
+<img src="./assets/tools/java.svg" width="72" height="72" alt="Java"> <img src="./assets/tools/typescript.svg" width="72" height="72" alt="TypeScript"> <img src="./assets/tools/selenium.svg" width="72" height="72" alt="Selenium"> <img src="./assets/tools/playwright.svg" width="72" height="72" alt="Playwright"> <img src="./assets/tools/appium.svg" width="72" height="72" alt="Appium"> <img src="./assets/tools/cucumber.svg" width="72" height="72" alt="Cucumber"> <img src="./assets/tools/jmeter.svg" width="72" height="72" alt="JMeter"> <img src="./assets/tools/jenkins.svg" width="72" height="72" alt="Jenkins"> <img src="./assets/tools/docker.svg" width="72" height="72" alt="Docker"> <img src="./assets/tools/aws.svg" width="72" height="72" alt="AWS">
+
 ## Results so far
 
 - **3 days to 1:** regression testing time at Zopsmart
